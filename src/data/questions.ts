@@ -1,0 +1,7 @@
+export const questions = [
+  { prompt: 'What value is stored in result?', code: 'function addOne(x) {\n  return x + 1\n}\n\nconst result = addOne(5)', options: ['5', '6', 'x + 1', 'Nothing'], answer: 1, explanation: 'The function adds 1 to 5, returns 6, then stores it in result.' },
+  { prompt: 'What happens first?', code: 'const message = getGreeting()', options: ['message is created', 'getGreeting is called', 'It is printed', 'The function is deleted'], answer: 1, explanation: 'JavaScript calls getGreeting first, then assigns the returned value.' },
+  { prompt: 'What does this function return?', code: 'function checkAge(age) {\n  if (age >= 18) return true\n  return false\n}', options: ['A number', 'A string', 'A boolean', 'Nothing'], answer: 2, explanation: 'Both paths return true or false, so the function returns a boolean.' },
+  { prompt: 'Which line sends a result back to the caller?', code: 'function double(value) {\n  const answer = value * 2\n  return answer\n}', options: ['function double(value)', 'const answer = value * 2', 'return answer', 'None of these'], answer: 2, explanation: 'return passes the value in answer back to the code that called double().' },
+  { prompt: 'Without a return statement, what does a JavaScript function return?', options: ['0', 'false', 'undefined', 'An error'], answer: 2, explanation: 'A function with no explicit return completes with undefined.' },
+]
